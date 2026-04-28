@@ -1,0 +1,9 @@
+sample_id,lang,audio_path,duration_sec,ref_text_path,ref_words_path
+fr_001,fr,dataset/audio/fr_001.m4a,14.2,dataset/ref_text/fr_001.txt,dataset/ref_words/fr_001.json
+it_001,it,dataset/audio/it_001.m4a,15.8,dataset/ref_text/it_001.txt,dataset/ref_words/it_001.json
+ru_001,ru,dataset/audio/ru_001.m4a,16.3,dataset/ref_text/ru_001.txt,dataset/ref_words/ru_001.json
+en_001,en,dataset/audio/en_001.m4a,13.9,dataset/ref_text/en_001.txt,dataset/ref_words/en_001.json
+pt_001,pt,dataset/audio/pt_001.m4a,15.1,dataset/ref_text/pt_001.txt,dataset/ref_words/pt_001.json
+es_001,es,dataset/audio/es_001.m4a,14.7,dataset/ref_text/es_001.txt,dataset/ref_words/es_001.json
+ja_001,ja,dataset/audio/ja_001.m4a,13.5,dataset/ref_text/ja_001.txt,dataset/ref_words/ja_001.json
+pl_001,pl,dataset/audio/pl_001.m4a,15.0,dataset/ref_text/pl_001.txt,dataset/ref_words/pl_001.json

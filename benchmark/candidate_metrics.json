@@ -1,0 +1,57 @@
+{
+  "overall": {
+    "samples_evaluated": 8,
+    "macro_wer": 0.0,
+    "macro_cer": 0.0,
+    "hallucination_proxy": 0.0,
+    "timing_abs_error_median_sec": 0.0,
+    "timing_abs_error_p95_sec": 0.0,
+    "latency_p50_sec": 8.1,
+    "latency_p95_sec": 8.495000000000001,
+    "cost_p50_usd": 0.028,
+    "cost_p95_usd": 0.02965,
+    "avg_cost_usd": 0.02825
+  },
+  "per_language": {
+    "fr": {
+      "wer": 0.0,
+      "cer": 0.0,
+      "hallucination_proxy": 0.0
+    },
+    "it": {
+      "wer": 0.0,
+      "cer": 0.0,
+      "hallucination_proxy": 0.0
+    },
+    "ru": {
+      "wer": 0.0,
+      "cer": 0.0,
+      "hallucination_proxy": 0.0
+    },
+    "en": {
+      "wer": 0.0,
+      "cer": 0.0,
+      "hallucination_proxy": 0.0
+    },
+    "pt": {
+      "wer": 0.0,
+      "cer": 0.0,
+      "hallucination_proxy": 0.0
+    },
+    "es": {
+      "wer": 0.0,
+      "cer": 0.0,
+      "hallucination_proxy": 0.0
+    },
+    "ja": {
+      "wer": 0.0,
+      "cer": 0.0,
+      "hallucination_proxy": 0.0
+    },
+    "pl": {
+      "wer": 0.0,
+      "cer": 0.0,
+      "hallucination_proxy": 0.0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {"word":"Je","start":0.20,"end":0.38},
+  {"word":"chante","start":0.40,"end":0.88},
+  {"word":"sous","start":0.90,"end":1.15},
+  {"word":"la","start":1.17,"end":1.30},
+  {"word":"pluie","start":1.32,"end":1.72},
+  {"word":"mais","start":1.90,"end":2.18},
+  {"word":"je","start":2.20,"end":2.33},
+  {"word":"garde","start":2.35,"end":2.78},
+  {"word":"le","start":2.80,"end":2.92},
+  {"word":"rythme","start":2.94,"end":3.44}
+]
